@@ -11,5 +11,5 @@ module "asg" {
 
 ### Run the following command
 ```
-terrform init 
+terraform init 
 terraform apply
